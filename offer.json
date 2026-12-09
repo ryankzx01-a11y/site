@@ -1,0 +1,10 @@
+{
+  "salesEnabled": true,
+  "basicCheckout": "https://pay.wiapy.com/NxW8y9PWpf",
+  "superCheckout": "https://pay.wiapy.com/x1R0_d47OB",
+  "basicPrice": 10,
+  "superPrice": 18,
+  "basicCount": 60,
+  "superCount": 140,
+  "guaranteeDays": 15
+}
